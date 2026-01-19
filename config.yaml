@@ -1,0 +1,35 @@
+# Multi-Exchange Futures Arbitrage Bot Configuration
+
+# Telegram Settings
+telegram:
+  bot_token: "8426267933:AAG2xA5IAmBN-QSIAJyaoq2_-JRT9zX12EE"
+  chat_id: -1003582014728
+  topic_id: 2998
+
+# Spread Detection Settings
+spread:
+  min_threshold_percent: 8.0  # Minimum spread percentage to trigger alert
+  alert_cooldown_seconds: 60   # Cooldown between alerts for same symbol
+
+# API Polling Settings
+polling:
+  interval_seconds: 2  # Delay between API requests (50ms)
+  
+# Exchange Settings
+exchanges:
+  asterdex:
+    base_url: "https://fapi.asterdex.com"
+    enabled: true
+    
+  mexc:
+    base_url: "https://contract.mexc.com"
+    enabled: true
+    
+  gateio:
+    base_url: "https://api.gateio.ws/api/v4"
+    enabled: true
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
